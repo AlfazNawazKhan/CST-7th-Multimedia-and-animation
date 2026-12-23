@@ -1,4 +1,10 @@
-# 🎬 Multimedia and Animation — CST 7th Semester
+# Welcome to diplomabyte contents
+
+## Subject: 🎬 Multimedia and Animation — CST 7th Semester
+
+### who's these for?
+these contents are mainly for those bangladeshi students who are studying in
+Diploma-in-Engineering, speacially from 2022 Probidhan
 
 Study notes for the Multimedia and Animation course, Diploma in Computer Science & Technology (CST). The notes are written mainly in **Bangla**, with technical terms in English.
 
@@ -62,3 +68,10 @@ These are supplementary study materials. Check important points against your off
 ## 📄 License
 
 Licensed under the [Apache License 2.0](./LICENSE).
+
+
+
+visit our website for more subjects: https://diplomabyte.vercel.app
+
+
+googlesite: https://sites.google.com/view/diplomabyte
